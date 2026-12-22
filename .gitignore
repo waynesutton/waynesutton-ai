@@ -60,3 +60,7 @@ prds/finish-updating-guide.md
 prds/setup-guide-new-features.md
 prds/agentmail-draft-inbox-audit.md
 prds/email-setup-finish.md
+
+# skills.sh (npx skills) installs stay local
+skills-lock.json
+.skill-lock.json
